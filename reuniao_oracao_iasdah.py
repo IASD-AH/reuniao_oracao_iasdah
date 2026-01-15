@@ -21,7 +21,7 @@ MESSAGE_TEXT = """*-----------------------------*
 _Por Zoom_
 
 Boa tarde a todos.
-Estão todos convidados para estarem presentes na reunião de oração de *hoje à noite às 20h00*.
+Estão todos convidados a estarem presentes na reunião de oração de *hoje à noite às 20h00*.
 
 *Acesso por Zoom:*
 https://us02web.zoom.us/j/480270323
